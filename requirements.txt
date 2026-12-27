@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+dnspython
+pytest
+httpx
