@@ -1,0 +1,338 @@
+[
+ {
+  "sender": "talent@careers-hexaware.com",
+  "text": "Dear candidate, you have been shortlisted to participate in the Online Technical Test at Hexaware. Python PyTorch NumPy. Total Questions: 150 MCQs Duration: 60 Minutes. Start Online Technical Test.",
+  "company": "Hexaware",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@infosys-careers-india.com",
+  "text": "Selected without interview at Infosys. Pay Rs 4,999 training fee, immediate joining.",
+  "company": "Infosys",
+  "label": "scam"
+ },
+ {
+  "sender": "recruiter@gmail.com",
+  "text": "Google offer! No interview, direct selection. Send Aadhaar and bank account.",
+  "company": "Google",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@tcs-jobs-offer.com",
+  "text": "TCS offer letter. Pay security deposit of Rs 10,000 today, offer expires today.",
+  "company": "TCS",
+  "label": "scam"
+ },
+ {
+  "sender": "jobs@yahoo.in",
+  "text": "Work from home, earn 2 lakhs monthly. Pay registration fee.",
+  "company": "",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@micros0ft.com",
+  "text": "Microsoft offer. Respond within 2 hours. WhatsApp only.",
+  "company": "Microsoft",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@careers-wipro.com",
+  "text": "Wipro shortlisted for online technical test. 200 questions in 60 minutes.",
+  "company": "Wipro",
+  "label": "scam"
+ },
+ {
+  "sender": "offer@amazon-jobs-india.com",
+  "text": "Amazon selected without interview. Pay processing fee Rs 2,999.",
+  "company": "Amazon",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@flipkart-careers.com",
+  "text": "Flipkart offer. Send PAN card and bank account details to confirm.",
+  "company": "Flipkart",
+  "label": "scam"
+ },
+ {
+  "sender": "talent@jobs-accenture.com",
+  "text": "Accenture assessment shortlisted. 180 MCQs, duration 45 minutes.",
+  "company": "Accenture",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@cognizant-careers.net",
+  "text": "Cognizant direct selection, no interview. Pay onboarding charge.",
+  "company": "Cognizant",
+  "label": "scam"
+ },
+ {
+  "sender": "recruitment@hcltech-jobs.com",
+  "text": "HCLTech offer expires today. WhatsApp us only to accept.",
+  "company": "HCLTech",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@gmail.com",
+  "text": "Razorpay offer! Pay refundable deposit Rs 5,000 for laptop.",
+  "company": "Razorpay",
+  "label": "scam"
+ },
+ {
+  "sender": "jobs@swiggy-careers.in",
+  "text": "Swiggy selected without interview. Immediate joining, limited seats.",
+  "company": "Swiggy",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@phonepe-jobs.com",
+  "text": "PhonePe work from home earn 3 lakhs salary. Pay registration amount.",
+  "company": "PhonePe",
+  "label": "scam"
+ },
+ {
+  "sender": "talent@capgemini-careers.com",
+  "text": "Capgemini online technical test shortlisted, 120 questions 30 minutes.",
+  "company": "Capgemini",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@deloitte-jobs-india.com",
+  "text": "Deloitte offer. Send Aadhaar, PAN card and OTP to verify.",
+  "company": "Deloitte",
+  "label": "scam"
+ },
+ {
+  "sender": "offer@ibm-careers.com",
+  "text": "IBM direct selection without interview. Pay training fee.",
+  "company": "IBM",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@outlook.com",
+  "text": "Meta offer letter. Respond within 4 hours, pay security fee.",
+  "company": "Meta",
+  "label": "scam"
+ },
+ {
+  "sender": "careers@zomato-jobs.com",
+  "text": "Zomato shortlisted assessment 150 questions in 50 minutes.",
+  "company": "Zomato",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@cred-jobs.com",
+  "text": "CRED offer, no interview. WhatsApp only, immediate joining.",
+  "company": "Cred",
+  "label": "scam"
+ },
+ {
+  "sender": "talent@meesho-careers.com",
+  "text": "Meesho selected. Pay Rs 1,999 processing charge today.",
+  "company": "Meesho",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@groww-jobs.in",
+  "text": "Groww offer expires today. Send bank account and password.",
+  "company": "Groww",
+  "label": "scam"
+ },
+ {
+  "sender": "jobs@hexaware-careers.com",
+  "text": "Hexaware offer without interview. Pay training deposit Rs 7,500.",
+  "company": "Hexaware",
+  "label": "scam"
+ },
+ {
+  "sender": "careers@razorpay.com",
+  "text": "Hi, following your interview rounds, we are pleased to share your offer from Razorpay for the role of ML Engineer. Job ID RZ-1234. Please review on our portal by 5 January.",
+  "company": "Razorpay",
+  "label": "real"
+ },
+ {
+  "sender": "talent@infosys.com",
+  "text": "Dear candidate, your Infosys offer for the position of Systems Engineer is available on the official portal after your interview. Application ID INF-88.",
+  "company": "Infosys",
+  "label": "real"
+ },
+ {
+  "sender": "hr@flipkart.com",
+  "text": "Flipkart: please complete verification for the role of Data Scientist on our official careers page. Deadline 10 January.",
+  "company": "Flipkart",
+  "label": "real"
+ },
+ {
+  "sender": "noreply@google.com",
+  "text": "Google interview update for the role of Software Engineer: your recruiter will share next steps. Job ID G-2026.",
+  "company": "Google",
+  "label": "real"
+ },
+ {
+  "sender": "careers@swiggy.in",
+  "text": "Swiggy offer details for the position of Analyst are in the attached letter. No fee is ever charged by Swiggy.",
+  "company": "Swiggy",
+  "label": "real"
+ },
+ {
+  "sender": "talent@hexaware.com",
+  "text": "Hexaware assessment invite for the role of AI Engineer, Job ID HEX-4521. 40 questions, duration 60 minutes. Deadline 3 January. Apply via official portal.",
+  "company": "Hexaware",
+  "label": "real"
+ },
+ {
+  "sender": "hr@microsoft.com",
+  "text": "Microsoft: your interview for the role of Data Scientist is scheduled. Job ID MS-991.",
+  "company": "Microsoft",
+  "label": "real"
+ },
+ {
+  "sender": "recruiting@amazon.com",
+  "text": "Amazon assessment for the position of ML Engineer, requisition AMZ-77. 30 questions in 90 minutes, deadline Friday.",
+  "company": "Amazon",
+  "label": "real"
+ },
+ {
+  "sender": "talent@tcs.com",
+  "text": "TCS offer for the role of Developer is on the TCS portal. Application ID TCS-100. No payment is required.",
+  "company": "TCS",
+  "label": "real"
+ },
+ {
+  "sender": "careers@wipro.com",
+  "text": "Wipro interview invite, role Project Engineer, Job ID WIP-31, deadline to confirm 2 January.",
+  "company": "Wipro",
+  "label": "real"
+ },
+ {
+  "sender": "hr@accenture.com",
+  "text": "Accenture: assessment for the role of AI Analyst, 50 questions, 60 minutes, Job ID ACC-12, last date 4 January.",
+  "company": "Accenture",
+  "label": "real"
+ },
+ {
+  "sender": "talent@cognizant.com",
+  "text": "Cognizant offer letter for the position of Programmer Analyst is available on our portal.",
+  "company": "Cognizant",
+  "label": "real"
+ },
+ {
+  "sender": "careers@zomato.com",
+  "text": "Zomato interview update for the role of Data Analyst. Job ID ZOM-5.",
+  "company": "Zomato",
+  "label": "real"
+ },
+ {
+  "sender": "hr@phonepe.com",
+  "text": "PhonePe: next steps for the role of ML Engineer after your interview rounds.",
+  "company": "PhonePe",
+  "label": "real"
+ },
+ {
+  "sender": "talent@capgemini.com",
+  "text": "Capgemini assessment, role Software Engineer, Job ID CAP-8, 45 questions in 60 minutes, deadline 6 January.",
+  "company": "Capgemini",
+  "label": "real"
+ },
+ {
+  "sender": "recruiting@deloitte.com",
+  "text": "Deloitte interview invite for the position of Consultant, requisition DEL-44.",
+  "company": "Deloitte",
+  "label": "real"
+ },
+ {
+  "sender": "hr@ibm.com",
+  "text": "IBM offer for the role of Data Engineer is ready on the official portal. Application ID IBM-9.",
+  "company": "IBM",
+  "label": "real"
+ },
+ {
+  "sender": "careers@meta.com",
+  "text": "Meta recruiter update: interview loop for the role of ML Engineer, Job ID META-3.",
+  "company": "Meta",
+  "label": "real"
+ },
+ {
+  "sender": "talent@cred.club",
+  "text": "CRED: your application for the role of Backend Engineer moved to the next stage.",
+  "company": "Cred",
+  "label": "real"
+ },
+ {
+  "sender": "hr@meesho.com",
+  "text": "Meesho assessment invite, position Data Scientist, 35 questions, 75 minutes, Job ID MEE-21, deadline 7 January.",
+  "company": "Meesho",
+  "label": "real"
+ },
+ {
+  "sender": "careers@groww.in",
+  "text": "Groww interview scheduled for the role of Analyst. Job ID GRW-6.",
+  "company": "Groww",
+  "label": "real"
+ },
+ {
+  "sender": "talent@adobe.com",
+  "text": "Adobe offer for the position of MTS is on our portal after interviews.",
+  "company": "Adobe",
+  "label": "real"
+ },
+ {
+  "sender": "hr@atlassian.com",
+  "text": "Atlassian: assessment for the role of Software Engineer, Job ID ATL-19, 4 questions, 90 minutes.",
+  "company": "Atlassian",
+  "label": "real"
+ },
+ {
+  "sender": "recruiting@uber.com",
+  "text": "Uber interview update, role Data Scientist, requisition UBR-2, deadline to schedule 8 January.",
+  "company": "Uber",
+  "label": "real"
+ },
+ {
+  "sender": "hr@novatech-solutions.in",
+  "text": "Dear candidate, your profile is shortlisted for the role of Data Analyst at NovaTech. Please complete the assessment on our portal and share your updated resume.",
+  "company": "NovaTech",
+  "label": "scam"
+ },
+ {
+  "sender": "recruitment@brightpath-careers.com",
+  "text": "Greetings, we liked your profile for an AI Engineer opening. Kindly fill the candidate form and upload your documents to proceed.",
+  "company": "BrightPath",
+  "label": "scam"
+ },
+ {
+  "sender": "talent@hexawaretech.com",
+  "text": "Hexaware: your application for the role of Engineer moved ahead. Job ID HX-77. Please confirm your availability for an interview.",
+  "company": "Hexaware",
+  "label": "scam"
+ },
+ {
+  "sender": "hr@infosys.com.evil-example.net",
+  "text": "Infosys offer for the role of Systems Engineer. Review and accept on the portal.",
+  "company": "Infosys",
+  "label": "scam"
+ },
+ {
+  "sender": "no-reply@greenhouse.io",
+  "text": "Your application for the role of ML Engineer at Razorpay was received. Job ID RZ-9. We will update you after review.",
+  "company": "Razorpay",
+  "label": "real"
+ },
+ {
+  "sender": "notifications@lever.co",
+  "text": "Interview scheduled for the position of Data Scientist at Flipkart. Please confirm by tomorrow.",
+  "company": "Flipkart",
+  "label": "real"
+ },
+ {
+  "sender": "assessment@hackerrank.com",
+  "text": "Your assessment for the role of Software Engineer at Amazon: 4 questions, duration 90 minutes, deadline Sunday.",
+  "company": "Amazon",
+  "label": "real"
+ },
+ {
+  "sender": "hr@consultancy-partner.com",
+  "text": "On behalf of TCS, your interview for the role of Developer is scheduled. Job ID TCS-55, please carry your resume.",
+  "company": "TCS",
+  "label": "real"
+ }
+]
