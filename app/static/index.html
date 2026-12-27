@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OfferGuard — Phase 1 demo</title>
+<style>body{font-family:system-ui,sans-serif;background:#17101f;color:#f5eefc;margin:0;padding:24px}main{max-width:680px;margin:auto}h1{margin:0}.sub{opacity:.75}label{display:block;margin:16px 0 6px;font-weight:600}input,textarea{width:100%;box-sizing:border-box;padding:12px;border-radius:10px;border:1px solid #5b4778;background:#241733;color:inherit}textarea{min-height:130px}button{margin-top:18px;width:100%;padding:14px;border:0;border-radius:12px;background:#e8590c;color:white;font-size:17px;font-weight:700;cursor:pointer}#out{margin-top:20px;background:#241733;border-radius:14px;padding:18px;display:none}.score{font-size:44px;font-weight:800}li{margin:8px 0}.note{font-size:13px;opacity:.7}</style></head>
+<body><main><h1>🛡️ OfferGuard</h1><p class="sub">Paste a suspicious offer. Get a risk score with exact reasons — no black box.</p>
+<label>Sender email</label><input id="sender" value="hr@infosys-careers-india.com">
+<label>Company they claim to be</label><input id="company" value="Infosys">
+<label>Offer message</label><textarea id="text">Congratulations! You are selected without interview at Infosys. Pay Rs 4,999 training fee for immediate joining. WhatsApp us only.</textarea>
+<button onclick="run()">Scan this offer</button>
+<div id="out"></div>
+<p class="note">Explainable rules + ML supporting signal (trained on synthetic data). A low score is not a guarantee — always verify on the official careers page. Never pay a fee to join a company.</p></main>
+<script>
+async function run(){
+ const out=document.getElementById('out');out.style.display='block';out.innerHTML='Scanning…';
+ try{
+  const res=await fetch('/scan',{method:'POST',headers:{'Content-Type':'application/json'},
+   body:JSON.stringify({sender_email:document.getElementById('sender').value,
+    company:document.getElementById('company').value,text:document.getElementById('text').value})});
+  const d=await res.json();
+  const color=d.score>=60?"#ff6b6b":d.score>=30?"#ffa94d":"#69db7c";
+  const ml=d.ml?`<p class="note">ML signal (synthetic-trained): ${Math.round(d.ml.probability*100)}% scam-like. Top phrases: ${(d.ml.top_scam_phrases||[]).join(', ')||'—'}</p>`:'';
+  out.innerHTML=`<div class="score" style="color:${color}">${d.score}/100</div><strong>${d.verdict}</strong>
+   <p class="note">Rule score ${d.rule_score}/100 — every point explained below.</p>
+   <ul>${d.reasons.map(r=>`<li>${r}</li>`).join('')}</ul>${ml}<p class="note">${d.note}</p>`;
+ }catch(e){out.innerHTML='Could not reach the scanner API. Is uvicorn running?';}
+}
+</script></body></html>
